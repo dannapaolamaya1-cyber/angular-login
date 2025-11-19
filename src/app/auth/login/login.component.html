@@ -1,0 +1,29 @@
+<div class="login-container">
+  <h2 class="title">Iniciar Sesión</h2>
+
+  <form [formGroup]="loginForm">
+    <p class="text-danger">{{loginError}}</p>
+
+    <div class="input-group">
+      <label>Email</label>
+      <input formControlName="email" type="email" />
+
+      <div *ngIf="email.invalid && (email.dirty || email.touched)" class="error">
+        <div *ngIf="email.errors?.['required']">El Email es requerido.</div>
+        <div *ngIf="email.errors?.['email']">Debe tener un formato válido.</div>
+      </div>
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <input formControlName="password" type="password" />
+
+      <div *ngIf="password.invalid && (password.dirty || password.touched)" class="error">
+        <div *ngIf="password.errors?.['required']">El Password es requerido.</div>
+      </div>
+    </div>
+
+    <button type="submit" (click)="login()" class="btn-primary">Ingresar</button>
+  </form>
+</div>
+

@@ -1,0 +1,43 @@
+.dashboard-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 15px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.user-card {
+  background-color: #f0f8ff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.user-card.guest {
+  background-color: #ffe6e6;
+}
+
+.user-card h3 {
+  margin: 0 0 10px 0;
+  color: #2a4dff;
+}
+
+.user-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.catalog-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2a4dff;
+  margin-bottom: 20px;
+}
+
+.games-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}

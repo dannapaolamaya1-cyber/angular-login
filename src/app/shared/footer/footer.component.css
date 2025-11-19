@@ -1,0 +1,21 @@
+footer {
+    background-color: #f1f1f1;
+    padding: 8px 0; /* antes 20px */
+    text-align: center;
+    margin-top: 10px;
+}
+
+.social-icons a {
+    margin: 0 6px; 
+    color: #2a4dff;
+    font-size: 16px; /* antes 20px */
+    transition: 0.3s;
+}
+
+.signature {
+    margin-top: 4px;
+    font-size: 12px; /* más pequeño */
+    color: #444;
+    font-weight: 500;
+}
+
